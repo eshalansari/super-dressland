@@ -1,0 +1,209 @@
+body {
+    background: #fff8fb;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Premium Navbar */
+nav {
+    background: white;
+    padding: 12px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+}
+
+
+/* Logo */
+.logo img {
+    width: 100px;
+    height: auto;
+    display: block;
+}
+
+
+/* Links */
+nav a {
+    color: #8b3a62;
+    text-decoration: none;
+    margin: 0 18px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #c2185b;
+}
+
+
+/* Button */
+button {
+    background: linear-gradient(45deg, #c2185b, #7b1e5a);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    margin: 20px auto;
+    display: block;
+}
+
+button:hover {
+    background: #ffd700;
+    color: #1c1c1c;
+}
+
+
+/* Hero Banner */
+.hero {
+    height: 350px;
+    background-image: url("images/banner.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    background: rgba(0,0,0,0.45);
+    padding: 35px 50px;
+    border-radius: 15px;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.hero-content p {
+    font-size: 22px;
+}
+
+
+/* Product Cards */
+.card {
+    background: white;
+    width: 280px;
+    padding: 15px;
+    margin: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    text-align: center;
+}
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+/* Collection Heading */
+h2 {
+    text-align: center;
+    color: #8b3a62;
+    font-size: 32px;
+    margin-top: 40px;
+}
+
+
+/* Card Hover Effect */
+.card {
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+
+/* Contact Section */
+.contact {
+    text-align: center;
+    background: white;
+    padding: 30px;
+    margin-top: 40px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+}
+
+.contact h2 {
+    color: #8b3a62;
+}
+
+.contact p {
+    font-size: 18px;
+}
+/* Premium Product Card Effect */
+
+.card {
+    transition: 0.3s ease;
+    overflow: hidden;
+}
+
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+
+/* Product Image Hover Zoom */
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+    transition: 0.4s ease;
+}
+
+
+.card:hover img {
+    transform: scale(1.05);
+}
+
+
+/* Product Heading */
+
+.card h3 {
+    color: #8b3a62;
+    font-size: 20px;
+}
+
+
+/* Price Style */
+
+.card strong {
+    color: #c2185b;
+}
+/* Footer */
+
+footer {
+    background: #7b1e5a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+}
+
+
+footer h2 {
+    font-size: 28px;
+}
+
+
+footer a {
+    color: #ffd700;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+footer a:hover {
+    color: white;
+}
