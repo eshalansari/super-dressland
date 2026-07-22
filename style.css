@@ -207,3 +207,27 @@ footer a {
 footer a:hover {
     color: white;
 }
+/* Navbar Menu Fix */
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-wrap: nowrap;
+}
+
+
+/* WhatsApp Icon */
+
+.whatsapp {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+}
+
+
+.whatsapp img {
+    width: 18px;
+    height: 18px;
+}
